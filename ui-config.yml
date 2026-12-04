@@ -23,4 +23,11 @@ antora:
       label: "Require Post-Quantum TLS"
       solveButton: false
 
+tabs:
+  - name: ">_ terminal"
+    url: /wetty
+  - name: "Web App"
+    url: https://webapp-${guid}.${domain}/
+    external: false
+
 
